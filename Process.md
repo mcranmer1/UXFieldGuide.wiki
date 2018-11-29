@@ -1,7 +1,7 @@
 # Process
 Provide deliverable(s) for each of the Process phases. Provide files, links, assets, video, et al. of how you and/or your Team addressed each of the following phases. Ensure each phase utilizes one (or more) method(s). Reference User Experience Team of One, DESN 338 UX 1, DESN 348 UX 2, and Lectures.
 
-# Define
+## Define
 The Who, Why, What, When, and How.
 
 Sample deliverables
@@ -11,7 +11,8 @@ Card Sorting
 See Chapter 2: Getting Started
 See Chapter 3: Building Support for Your Work
 “If you’re only going to do one thing” see Chapter 1: UX 101
-Research
+
+## Research
 Stop guessing. Research it.
 
 Sample deliverables
@@ -29,7 +30,8 @@ InVision or Sketch app Prototype
 Lo-to-Medium Physical Model
 Chapter 7: Design Methods
 “If you’re only going to do one thing” see Chapter 7: Design Methods
-Build
+
+## Build
 Digitize it. Code it. Make it real.
 
 Sample deliverables
@@ -38,7 +40,8 @@ Beta-version of product (app, site, et al.)
 Hi-Fidelity Physical model
 Reference UX 1, UX 2, Web 1, Web 2, and/other VCD courses
 “If you’re only going to do one thing”, make it, but then evaluate it through the Process phases.
-Evaluate
+
+## Evaluate
 Nothing is perfect. How can it improved? What will replace it eventually? Why will it no longer be necessary?
 
 * Sample deliverables
