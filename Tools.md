@@ -28,6 +28,8 @@ UXDesign.cc keeps an ongoing list of tools for specific tasks in the UX workflow
 3. We should employ different layers of thinking.
 
 
+![Chart]( UXFieldGuide/Chart.png)
+      
 
 4. We should treat the tools as derivatives of envisioned product experiences.
 
