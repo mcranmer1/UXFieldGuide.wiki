@@ -6,8 +6,8 @@ More than how it looks.
 * Biases: Subjective ideas that influences mental models.
 * Cognitive Load: Balance of too much and too little information.
 * Affordance: All actions that are made physically possible by the properties of an object or an environment.
-Interaction Principles:
-Consistency - all door handles look the same
+* Interaction Principles:
+** Consistency - all door handles look the same
 Perceivability - door handles at waist level
 Learnablility - no instructions to use door
 Predictability - push, pull, turn?
